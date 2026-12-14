@@ -1,0 +1,25 @@
+{
+	"title": "Quake III Arena Maps",
+	"type": "map",
+	"tags": [
+		"fun",
+		"build"
+	],
+	"ignore": [
+		"tools/*",
+		"workshop/*",
+		"graphify-out/*",
+		".claude/*",
+		"*.md",
+		"*.py",
+		"*.ps1",
+		"*.gma",
+		"*.vmf",
+		"*.txt.bak",
+		".git*",
+		"lua/autorun/q3map_autotest.lua",
+		"gfx_2d_*.png",
+		"LICENSE",
+		"CREDITS.txt"
+	]
+}

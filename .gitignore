@@ -1,0 +1,21 @@
+# Only the addon's own code and build tools are tracked: everything is ignored unless listed.
+# No Quake III game data, test scripts or working notes.
+*
+!*/
+!.gitignore
+!LICENSE
+!README.md
+!CREDITS.txt
+!addon.json
+!lua/**/*.lua
+!gamemodes/quake3/gamemode/*.lua
+!gamemodes/quake3/quake3.txt
+!gamemodes/quake3/icon24.png
+!tools/build_content.py
+!tools/q3_custom_maps.png
+# the empty carrier level (our own source and compile of it)
+!tools/void/q3map_void.vmf
+!maps/q3map_void.bsp
+# local test script
+lua/autorun/q3map_autotest.lua
+data_static/
